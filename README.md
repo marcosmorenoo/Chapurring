@@ -1,12 +1,12 @@
-# Chapurring
+# Oranje Vos
 
-App personal para aprender neerlandés (de Países Bajos) desde cero hasta A2, en español. App web instalable en el iPhone, sin servidor: los datos se guardan solo en el teléfono.
+Personal app for learning Dutch (Netherlands), from A0 to B1. Installable web app (PWA) for iPhone, with no server and no accounts: progress is saved only on the device (localStorage).
 
-- Repaso con recuperación activa y repetición espaciada (FSRS-4.5).
-- Vocabulario ordenado por frecuencia (A0 y A1), siempre con de/het.
-- Píldoras de gramática con pista y segundo intento.
-- Pares mínimos de vocales con las voces neerlandesas del iPhone, y shadowing.
+- **Lesson**: daily lesson (review, new words, grammar, ear training, listening and shadowing), single modes (Review, Practice, New words, Grammar, Ear, Listen) and a learning path by level with the fox guide.
+- **Words**: search, word cards and your own words.
+- **Progress**: learning / known / retained words, grammar accuracy, settings and app language (English or Spanish).
 
-Instalar: abrir la web en Safari › Compartir › Añadir a pantalla de inicio.
+Memory: FSRS-4.5 spaced repetition. Practice mode does not change the review schedule.
+Voices: the iPhone's Dutch voices (Web Speech API). Content sources and licences: `data/FUENTES.md`.
 
-Vocabulario ordenado con [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (CC BY-SA 4.0).
+Update: push to `main` and bump `V` in `sw.js`.
